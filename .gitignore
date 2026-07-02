@@ -1,0 +1,44 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local environments and editor noise
+.venv/
+.env
+.ipynb_checkpoints/
+
+# Generated training / deployment artifacts
+artifacts/
+small100_stem_yo_int8_deploy/
+*.zip
+*.safetensors
+*.pt
+*.bin
+
+# Generated data outputs
+data/processed/
+
+# Runtime / UI outputs
+*.png
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db.vscode/
+__pycache__/
+*.pyc
+
+# Generated data splits and extracted text
+data/processed/
+project_text.txt
+
+# Local model artifacts and deploy bundles
+artifacts/
+small100_stem_yo_int8_deploy/
+*.zip
+*.pt
+*.bin
+*.safetensors
+
+# Notebook/runtime noise
+.ipynb_checkpoints/
